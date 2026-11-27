@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oyun Sarayı — Ücretsiz Online Oyunlar</title>
+  <meta name="description" content="Tarayıcıda hemen oynanan ücretsiz oyunlar.">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/portal.css">
+  <script type="module" src="/js/portal.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">🏰 Oyun<span>Sarayı</span></a>
+    <input id="search" class="search" type="search" placeholder="Oyun ara…" aria-label="Oyun ara">
+    <a class="button ghost" href="/yonetim">Yönetim</a>
+  </header>
+  <nav id="categories" class="categories" aria-label="Kategoriler"></nav>
+  <main class="container">
+    <section id="popular-section" hidden>
+      <h2>🔥 En Çok Oynananlar</h2>
+      <div id="popular" class="grid"></div>
+    </section>
+    <section>
+      <h2 id="list-title">Tüm Oyunlar</h2>
+      <div id="games" class="grid"></div>
+      <p id="empty" class="muted" hidden>Burada henüz oyun yok.</p>
+    </section>
+  </main>
+</body>
+</html>

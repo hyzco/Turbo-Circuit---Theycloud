@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oyun — Oyun Sarayı</title>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/portal.css">
+  <script type="module" src="/js/play.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">🏰 Oyun<span>Sarayı</span></a>
+    <a class="button ghost" href="/">← Tüm oyunlar</a>
+  </header>
+  <main class="container">
+    <div class="play-head">
+      <h1 id="title">Yükleniyor…</h1>
+      <button id="fullscreen" class="button" type="button" hidden>⛶ Tam ekran</button>
+    </div>
+    <div id="stage" class="stage"></div>
+    <p id="description" class="muted"></p>
+    <h2>Benzer Oyunlar</h2>
+    <div id="similar" class="grid"></div>
+  </main>
+</body>
+</html>

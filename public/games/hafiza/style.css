@@ -1,0 +1,7 @@
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(92vw, 78vh, 440px); }
+.tile {
+  aspect-ratio: 1; border: 0; border-radius: 12px; background: #3a2f6e; color: transparent;
+  font-size: clamp(1.5rem, 7vmin, 3rem); cursor: pointer;
+}
+.tile.open { background: #f4f1ff; color: #000; }
+.tile.matched { background: #43c97a; color: #000; cursor: default; }

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Yönetim — Oyun Sarayı</title>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/admin.css">
+  <script type="module" src="/js/admin.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">🏰 Oyun<span>Sarayı</span></a>
+    <button id="logout" class="button ghost" type="button" hidden>Çıkış</button>
+  </header>
+  <main class="container narrow">
+    <p id="status" class="status" role="status"></p>
+
+    <form id="login" class="panel" hidden>
+      <h1>Yönetici Girişi</h1>
+      <label>Parola<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="button" type="submit">Giriş yap</button>
+    </form>
+
+    <div id="panel" hidden>
+      <form id="add" class="panel">
+        <h1>Oyun Ekle</h1>
+        <label>Oyun adı<input name="title" minlength="2" maxlength="60" required></label>
+        <label>Açıklama<textarea name="description" maxlength="300" rows="2"></textarea></label>
+        <div class="row">
+          <label>Kategori<select name="category" required></select></label>
+          <label>Simge (emoji)<input name="icon" maxlength="16" placeholder="🎮"></label>
+        </div>
+        <label>Ekleme yöntemi
+          <select name="method">
+            <option value="link">Oyun adresi (https link)</option>
+            <option value="upload">HTML dosyası yükle</option>
+          </select>
+        </label>
+        <label id="url-field">Oyun adresi<input name="url" type="url" placeholder="https://…" required></label>
+        <label id="file-field" hidden>HTML dosyası (tek dosya, en fazla 2 MB)<input name="file" type="file" accept=".html,text/html"></label>
+        <p class="muted">Yalnızca yayınlama hakkınız olan oyunları ekleyin. Bazı siteler başka sayfa içinde açılmaya izin vermez.</p>
+        <button class="button" type="submit">Oyunu ekle</button>
+      </form>
+
+      <section class="panel">
+        <h2>Oyunlar</h2>
+        <ul id="list" class="game-list"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
